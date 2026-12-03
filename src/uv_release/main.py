@@ -12,7 +12,7 @@ GIT_REMOTE_DEFAULT = "origin"
 def run(cmd: Sequence[str], capture: bool = False) -> str:
     """Run a command and optionally capture output."""
     try:
-        result = subprocess.run(
+        result = subprocess.run(  # noqa: S603
             args=cmd,
             check=True,
             text=True,
